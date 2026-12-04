@@ -257,7 +257,7 @@ function ItemCard({ it, phases, i }) {
       <div className="ot-item-top">
         <div>
           <div className="ot-item-id">
-            Item #{i + 1}
+            Item
             {it.type ? ` · ${it.type}` : ""}
           </div>
         </div>
